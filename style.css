@@ -1,0 +1,174 @@
+
+#scrollToTopBtn {
+    position: fixed;
+    bottom: 70px;
+    right: 12px;
+    display: none;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    border: 2px solid #c7693a;
+    z-index: 1;
+}
+
+#scrollToTopBtn:hover {
+    background-color:#c7693a;
+}
+
+*{
+    margin: 0px;
+}
+/* header section */
+
+.carousel {
+    margin-top: -110px;
+}
+.color{
+    color: #c7693a;
+    font-size: 20px;
+}
+.back-ground{
+    background-color: #fcfcfc;
+}
+.text{
+    font-family: cursive;
+}
+.change-font{
+    font-size: 14px;
+}
+.btn-secondary{
+    background-color: #c7693a !important;
+}
+/* fourth section */
+.back-ground-img{
+    background-image: url(./image/pic-6.jpg);
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+}
+.bg-opacity-100 {
+    opacity: 0.91;
+}
+/* fifth-section */
+.bg{
+    background-image: url(./image/pic-16.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position:bottom;
+}
+.bc{
+    
+    background-image: url(./image/pic-27.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position:bottom;
+}
+.p-10{
+    padding: 100px;
+}
+.border-warning{
+    border: 1px solid #c7693a !important;
+}
+/* sixth section */
+.change-fon{
+    font-size: 15px;
+}
+.image-background{
+    background-image: url(./image/pic-5.jpg);
+    background-repeat: no-repeat;
+    background-size:contain;
+    background-position:center;
+}
+i{
+    font-size: 45px;
+    width: 100px;
+    color: #c7693a;
+}
+.bg-color{
+    background-color: #f7faf9;
+}
+/* nineth section */
+.get-background{
+    background-image: url(./image/home.jpg);
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+}
+
+/* story section  */
+.change-background{
+    background-image: url(./image/pic-8.jpg);
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+}
+.control-background{
+    background-image: url(./image/pic-9.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+
+.give-background{
+    background-image: url(./image/pic-2.jpg);
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+}
+
+.give-it-bg{
+    background-image: url(./image/pic-11.jpg);
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+}
+
+.get-the-background{
+    background-image: url(./image/pic-12.jpg);
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+}
+.give-the-bg{
+    background-image: url(./image/pic-16.jpg);
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+}
+
+
+.bf{
+    
+    background-image: url(./image/pic-10.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position:bottom;
+}
+
+.bfc{
+    
+    background-image: url(./image/pic-23.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position:bottom;
+}
+
+.bfg{
+    
+    background-image: url(./image/home-1.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position:bottom;
+}
+
+.bgfcd{
+    
+    background-image: url(./image/pic-9.jpg);
+    background-repeat: no-repeat;
+    background-size:contain;
+    background-position:center;
+}
